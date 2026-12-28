@@ -15,7 +15,7 @@ for p in range(16):
  NEIGH.append(tuple(ns))
 
 def row_lc(b,r):
- lc=0; base=r*4; a=-1; bb=-1; cc=-1
+ lc=0; base=r*4
  # collect goal cols in order, count inversions
  vals=[]
  for c in range(4):
